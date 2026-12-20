@@ -1,0 +1,1569 @@
+{
+ "generator": "tools/gen_corpus.py",
+ "seed": 20261220,
+ "images": [
+  {
+   "file": "images/01_terminal_openai_key.png",
+   "description": "terminal: exported OpenAI key, python traceback",
+   "width": 2200,
+   "height": 359,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "sk-proj-MfI9gsyJsoKwM5aMkIbUtpl9VEJYqokFephU9J5oo7YibcqF",
+     "core": "MfI9gsyJsoKwM5aMkIbUtpl9VEJYqokFephU9J5oo7YibcqF",
+     "box": [
+      681,
+      75,
+      1559,
+      100
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "sk-proj-MfI9********************bcqF",
+     "core": "sk-proj-MfI9",
+     "box": [
+      1182,
+      260,
+      1747,
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/02_terminal_anthropic_curl.png",
+   "description": "terminal: curl with x-api-key header (Anthropic key)",
+   "width": 2400,
+   "height": 285,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "sk-ant-api03-izgrGeVHzPt7b5E5moMow7JM7dD3rTYuTnvTsevFzcUcr7mwNoN4EKL8",
+     "core": "izgrGeVHzPt7b5E5moMow7JM7dD3rTYuTnvTsevFzcUcr7mwNoN4EKL8",
+     "box": [
+      337,
+      112,
+      1418,
+      137
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/03_terminal_github_token.png",
+   "description": "terminal: git remote with embedded ghp_ token, gh auth status",
+   "width": 2300,
+   "height": 359,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "ghp_UBQJQ7cRISN5CxctEI5Cf7eEM1k7hSLD1eow",
+     "core": "UBQJQ7cRISN5CxctEI5Cf7eEM1k7hSLD1eow",
+     "box": [
+      274,
+      112,
+      902,
+      138
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "ghp_hiUVYmycQeLnBqvRpTWEBS8bKBawv99tqsiA",
+     "core": "hiUVYmycQeLnBqvRpTWEBS8bKBawv99tqsiA",
+     "box": [
+      196,
+      260,
+      824,
+      286
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/04_terminal_aws_credentials.png",
+   "description": "terminal: cat ~/.aws/credentials (AKIA + secret)",
+   "width": 1800,
+   "height": 285,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "AKIAGPG6AVFI2PGUCNFF",
+     "core": "GPG6AVFI2PGUCNFF",
+     "box": [
+      337,
+      150,
+      651,
+      169
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "GMk/BczpkOGOc/clN61MnpXlEkhDuAViB4oZwwMp",
+     "core": "GMk/BczpkOGOc/clN61MnpXlEkhDuAViB4oZwwMp",
+     "box": [
+      399,
+      186,
+      1026,
+      211
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/05_editor_google_key.png",
+   "description": "light editor: firebase config with AIza key",
+   "width": 1700,
+   "height": 322,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "AIzaM-3wOHL7lam-oDmDB7l2t9NjE8tHpQQSqOs",
+     "core": "M-3wOHL7lam-oDmDB7l2t9NjE8tHpQQSqOs",
+     "box": [
+      196,
+      149,
+      808,
+      174
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/06_terminal_jwt_bearer.png",
+   "description": "terminal: curl with Authorization: Bearer JWT",
+   "width": 2880,
+   "height": 202,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI4NDM3MDMzIiwibmFtZSI6IlRlc3QgVXNlciIsImlhdCI6MTczMDA0ODg2NX0.NqUqzAGx1t48uMf-A6S8CZKMWh_V_I4nERjv6O-bJi2",
+     "core": "eyJzdWIiOiI4NDM3MDMzIiwibmFtZSI6IlRlc3QgVXNlciIsImlhdCI6MTczMDA0ODg2NX0.NqUqzAGx1t48uMf-A6S8CZKMWh_V_I4nERjv6O-bJi2",
+     "box": [
+      428,
+      109,
+      2626,
+      133
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/07_editor_env_file.png",
+   "description": ".env pane in a dark editor (many assignment kinds)",
+   "width": 1900,
+   "height": 470,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "assignment",
+     "text": "postgres://app:gqjB2MBkIlbeQFVJNz@db.internal:5432/app",
+     "core": "gqjB2MBkIlbeQFVJNz",
+     "box": [
+      227,
+      149,
+      1073,
+      174
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "10.0.12.7",
+     "core": "10.0.12.7",
+     "box": [
+      196,
+      187,
+      338,
+      206
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "sk_live_BIGoCGjM27zFnwV2fmXUQYJY",
+     "core": "BIGoCGjM27zFnwV2fmXUQYJY",
+     "box": [
+      305,
+      223,
+      807,
+      249
+     ]
+    },
+    {
+     "category": "high_entropy",
+     "text": "d0551bb5ba38e83b8f0e80cb26b33834e91bad17668a1e01826865546f2378fe",
+     "core": "d0551bb5ba38e83b8f0e80cb26b33834e91bad17668a1e01826865546f2378fe",
+     "box": [
+      258,
+      260,
+      1261,
+      280
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "Tr0ub4dor&3-horse",
+     "core": "Tr0ub4dor&3-horse",
+     "box": [
+      258,
+      297,
+      525,
+      317
+     ]
+    },
+    {
+     "category": "email",
+     "text": "noreply@acme-mail.com",
+     "core": "noreply@acme-mail.com",
+     "box": [
+      180,
+      334,
+      510,
+      359
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "k9X2-pQ7m-Lr4T-z8Wc",
+     "core": "k9X2-pQ7m-Lr4T-z8Wc",
+     "box": [
+      149,
+      371,
+      447,
+      396
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/08_terminal_private_key.png",
+   "description": "terminal: cat of an OpenSSH private key block",
+   "width": 1500,
+   "height": 470,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "private_key",
+     "text": "-----BEGIN OPENSSH PRIVATE KEY-----",
+     "core": "BEGIN OPENSSH PRIVATE",
+     "box": [
+      24,
+      113,
+      572,
+      132
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "O3elXZmHvgpsIO5nfKEX/UpcFQKi8eKADsI7Ghe2xBGzkG3kKIxLup7wkt/+jQkb",
+     "core": "O3elXZmHvgpsIO5nfKEX/UpcFQKi8eKADsI7Ghe2xBGzkG3kKIxLup7wkt/+jQkb",
+     "box": [
+      24,
+      149,
+      1026,
+      174
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "ekErjyexXLCcpei4bKnAte+Dw+o7pXQAslkmhzJjFaM/ujFMqcXEp2Dhso6ScYkM",
+     "core": "ekErjyexXLCcpei4bKnAte+Dw+o7pXQAslkmhzJjFaM/ujFMqcXEp2Dhso6ScYkM",
+     "box": [
+      24,
+      186,
+      1026,
+      211
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "S3stMI+MP+lw3JVAJE10cFxpkrE0/OAU48expcHqM6eT3fIv8OAt3Nv0IQNW+t+g",
+     "core": "S3stMI+MP+lw3JVAJE10cFxpkrE0/OAU48expcHqM6eT3fIv8OAt3Nv0IQNW+t+g",
+     "box": [
+      24,
+      223,
+      1026,
+      248
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "T3Tghf2nzcPyjAVU3IozUrOAQMXGRcH1E9bG6BaXz+grQVy/6HsIOKEjJ0oiScH3",
+     "core": "T3Tghf2nzcPyjAVU3IozUrOAQMXGRcH1E9bG6BaXz+grQVy/6HsIOKEjJ0oiScH3",
+     "box": [
+      24,
+      260,
+      1026,
+      285
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "AbiicQBHxQEZ1mFbMeqODyL7WydzH+zPkyLg4itBA0ktXBhy4HU2DWpb/LbycQbc",
+     "core": "AbiicQBHxQEZ1mFbMeqODyL7WydzH+zPkyLg4itBA0ktXBhy4HU2DWpb/LbycQbc",
+     "box": [
+      24,
+      297,
+      1026,
+      322
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "rhFMFAeKEa1SFcg7Q2JNS1u531gD==",
+     "core": "rhFMFAeKEa1SFcg7Q2JNS1u531gD==",
+     "box": [
+      24,
+      334,
+      494,
+      359
+     ]
+    },
+    {
+     "category": "private_key",
+     "text": "-----END OPENSSH PRIVATE KEY-----",
+     "core": "END OPENSSH PRIVATE",
+     "box": [
+      24,
+      372,
+      541,
+      391
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/09_terminal_high_entropy.png",
+   "description": "terminal: unknown-format random tokens (hex/base64/url-safe)",
+   "width": 2400,
+   "height": 322,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "high_entropy",
+     "text": "9af77cf95c1e3c9ea0a86b6123c628e8610641fc",
+     "core": "9af77cf95c1e3c9ea0a86b6123c628e8610641fc",
+     "box": [
+      587,
+      112,
+      1214,
+      132
+     ]
+    },
+    {
+     "category": "high_entropy",
+     "text": "97C2E4ECC0930BC49230525E42A573DBF28584121C0245818C8CEF31E672816A",
+     "core": "97C2E4ECC0930BC49230525E42A573DBF28584121C0245818C8CEF31E672816A",
+     "box": [
+      431,
+      150,
+      1434,
+      169
+     ]
+    },
+    {
+     "category": "high_entropy",
+     "text": "Cs95FDHJnjMQ3C+/spy6Ycb3i1hNCRgJg1rjhwkrb7==",
+     "core": "Cs95FDHJnjMQ3C+/spy6Ycb3i1hNCRgJg1rjhwkrb7==",
+     "box": [
+      462,
+      186,
+      1152,
+      211
+     ]
+    },
+    {
+     "category": "high_entropy",
+     "text": "X28ew0z-jdRxTPzT2SAeSieOuHWRcEcF",
+     "core": "X28ew0z-jdRxTPzT2SAeSieOuHWRcEcF",
+     "box": [
+      415,
+      223,
+      917,
+      248
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/10_dashboard_users.png",
+   "description": "light admin dashboard: user table with emails/phones/hosts",
+   "width": 2400,
+   "height": 1300,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "internal_host",
+     "text": "api-gw.internal:8443",
+     "core": "api-gw.internal:8443",
+     "box": [
+      531,
+      184,
+      758,
+      206
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "10.12.3.44",
+     "core": "10.12.3.44",
+     "box": [
+      484,
+      235,
+      603,
+      251
+     ]
+    },
+    {
+     "category": "email",
+     "text": "aiko.tanaka@example.jp",
+     "core": "aiko.tanaka@example.jp",
+     "box": [
+      760,
+      435,
+      1055,
+      458
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+81 3-1234-5678",
+     "core": "+81 3-1234-5678",
+     "box": [
+      1340,
+      435,
+      1553,
+      453
+     ]
+    },
+    {
+     "category": "email",
+     "text": "liam.oconnor@example.ie",
+     "core": "liam.oconnor@example.ie",
+     "box": [
+      760,
+      505,
+      1073,
+      528
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+353 1 555 0142",
+     "core": "+353 1 555 0142",
+     "box": [
+      1340,
+      505,
+      1551,
+      523
+     ]
+    },
+    {
+     "category": "email",
+     "text": "sofia.rossi@example.it",
+     "core": "sofia.rossi@example.it",
+     "box": [
+      760,
+      575,
+      1031,
+      598
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+39 06 6982 1234",
+     "core": "+39 06 6982 1234",
+     "box": [
+      1340,
+      575,
+      1566,
+      593
+     ]
+    },
+    {
+     "category": "email",
+     "text": "rahul.mehta@example.in",
+     "core": "rahul.mehta@example.in",
+     "box": [
+      760,
+      645,
+      1064,
+      668
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+91 98765 43210",
+     "core": "+91 98765 43210",
+     "box": [
+      1340,
+      645,
+      1559,
+      663
+     ]
+    },
+    {
+     "category": "email",
+     "text": "chen.wei@example.cn",
+     "core": "chen.wei@example.cn",
+     "box": [
+      760,
+      715,
+      1030,
+      738
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+86 10 6552 9988",
+     "core": "+86 10 6552 9988",
+     "box": [
+      1340,
+      715,
+      1566,
+      733
+     ]
+    },
+    {
+     "category": "email",
+     "text": "grace.lim@example.sg",
+     "core": "grace.lim@example.sg",
+     "box": [
+      760,
+      785,
+      1035,
+      808
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+65 9123 4567",
+     "core": "+65 9123 4567",
+     "box": [
+      1340,
+      785,
+      1528,
+      803
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/11_email_client.png",
+   "description": "email client: headers + signature with phone",
+   "width": 2000,
+   "height": 1100,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "email",
+     "text": "priya.nair@globex-corp.com",
+     "core": "priya.nair@globex-corp.com",
+     "box": [
+      240,
+      184,
+      552,
+      206
+     ]
+    },
+    {
+     "category": "email",
+     "text": "ops-team@globex-corp.com",
+     "core": "ops-team@globex-corp.com",
+     "box": [
+      77,
+      224,
+      388,
+      246
+     ]
+    },
+    {
+     "category": "email",
+     "text": "j.smith@globex-corp.com",
+     "core": "j.smith@globex-corp.com",
+     "box": [
+      400,
+      224,
+      683,
+      246
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "staging-01.corp",
+     "core": "staging-01.corp",
+     "box": [
+      70,
+      471,
+      260,
+      494
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "10.20.30.40",
+     "core": "10.20.30.40",
+     "box": [
+      283,
+      471,
+      429,
+      489
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "Wint3r!s-C0ming",
+     "core": "Wint3r!s-C0ming",
+     "box": [
+      541,
+      529,
+      745,
+      552
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+44 7700 900123",
+     "core": "+44 7700 900123",
+     "box": [
+      134,
+      703,
+      354,
+      721
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+1 (415) 555-0199",
+     "core": "+1 (415) 555-0199",
+     "box": [
+      461,
+      703,
+      693,
+      724
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/12_contacts_international_phones.png",
+   "description": "contacts list: international phone formats",
+   "width": 2100,
+   "height": 716,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "phone",
+     "text": "+65 9123 4567",
+     "core": "+65 9123 4567",
+     "box": [
+      196,
+      116,
+      401,
+      135
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+44 20 7946 0958",
+     "core": "+44 20 7946 0958",
+     "box": [
+      1141,
+      116,
+      1387,
+      135
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+1 (212) 555-0147",
+     "core": "+1 (212) 555-0147",
+     "box": [
+      100,
+      179,
+      351,
+      202
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+49 30 901820",
+     "core": "+49 30 901820",
+     "box": [
+      1222,
+      180,
+      1427,
+      199
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+81 90-1234-5678",
+     "core": "+81 90-1234-5678",
+     "box": [
+      137,
+      244,
+      385,
+      263
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+91 98765 43210",
+     "core": "+91 98765 43210",
+     "box": [
+      1169,
+      244,
+      1407,
+      263
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+33 1 42 68 53 00",
+     "core": "+33 1 42 68 53 00",
+     "box": [
+      151,
+      308,
+      397,
+      327
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+61 2 9374 4000",
+     "core": "+61 2 9374 4000",
+     "box": [
+      1220,
+      308,
+      1450,
+      327
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+55 11 91234-5678",
+     "core": "+55 11 91234-5678",
+     "box": [
+      137,
+      372,
+      401,
+      391
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+27 21 555 0123",
+     "core": "+27 21 555 0123",
+     "box": [
+      1263,
+      372,
+      1493,
+      391
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+971 4 555 0199",
+     "core": "+971 4 555 0199",
+     "box": [
+      118,
+      436,
+      348,
+      455
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+52 55 5555 0123",
+     "core": "+52 55 5555 0123",
+     "box": [
+      1196,
+      436,
+      1442,
+      455
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "020 7946 0958",
+     "core": "020 7946 0958",
+     "box": [
+      235,
+      500,
+      435,
+      519
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "(02) 9374 4000",
+     "core": "(02) 9374 4000",
+     "box": [
+      1335,
+      499,
+      1538,
+      522
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "0049 89 1234567",
+     "core": "0049 89 1234567",
+     "box": [
+      302,
+      564,
+      535,
+      583
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+86 138 0013 8000",
+     "core": "+86 138 0013 8000",
+     "box": [
+      1179,
+      564,
+      1442,
+      583
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/13_checkout_cards.png",
+   "description": "billing page: card numbers (Luhn-valid test PANs)",
+   "width": 1800,
+   "height": 900,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "card",
+     "text": "4111 1111 1111 1111",
+     "core": "4111 1111 1111 1111",
+     "box": [
+      287,
+      182,
+      578,
+      201
+     ]
+    },
+    {
+     "category": "card",
+     "text": "5500-0000-0000-0004",
+     "core": "5500-0000-0000-0004",
+     "box": [
+      287,
+      352,
+      581,
+      371
+     ]
+    },
+    {
+     "category": "card",
+     "text": "3782 822463 10005",
+     "core": "3782 822463 10005",
+     "box": [
+      287,
+      522,
+      553,
+      541
+     ]
+    },
+    {
+     "category": "card",
+     "text": "4012888888881881",
+     "core": "4012888888881881",
+     "box": [
+      287,
+      692,
+      553,
+      711
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/14_terminal_internal_hosts.png",
+   "description": "terminal: dev server + logs with internal hosts/IPs",
+   "width": 2000,
+   "height": 359,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "internal_host",
+     "text": "localhost:3000",
+     "core": "localhost:3000",
+     "box": [
+      352,
+      112,
+      572,
+      132
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "192.168.1.24:3000",
+     "core": "192.168.1.24:3000",
+     "box": [
+      352,
+      150,
+      619,
+      169
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "payments.internal",
+     "core": "payments.internal",
+     "box": [
+      290,
+      186,
+      557,
+      211
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "10.4.0.17",
+     "core": "10.4.0.17",
+     "box": [
+      759,
+      187,
+      901,
+      206
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "172.20.3.9:8443",
+     "core": "172.20.3.9:8443",
+     "box": [
+      290,
+      224,
+      526,
+      243
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "officejet-3f.local",
+     "core": "officejet-3f.local",
+     "box": [
+      321,
+      260,
+      604,
+      285
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "127.0.0.1:5432",
+     "core": "127.0.0.1:5432",
+     "box": [
+      352,
+      298,
+      572,
+      317
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/15_terminal_stacktrace_url_token.png",
+   "description": "terminal: Node stack trace, token in URL query string",
+   "width": 2600,
+   "height": 248,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "internal_host",
+     "text": "billing.corp",
+     "core": "billing.corp",
+     "box": [
+      321,
+      112,
+      510,
+      137
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "bubfDoYCatmaVnQChDWbjXl5UC85Csns",
+     "core": "bubfDoYCatmaVnQChDWbjXl5UC85Csns",
+     "box": [
+      885,
+      112,
+      1387,
+      137
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/16_editor_yaml_secrets.png",
+   "description": "light editor: config.yaml with password:/client_secret: lines",
+   "width": 1500,
+   "height": 359,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "internal_host",
+     "text": "pg-primary.internal",
+     "core": "pg-primary.internal",
+     "box": [
+      149,
+      112,
+      447,
+      137
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "correct-horse-battery",
+     "core": "correct-horse-battery",
+     "box": [
+      211,
+      186,
+      541,
+      211
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "acme-web-prod",
+     "core": "acme-web-prod",
+     "box": [
+      227,
+      260,
+      432,
+      285
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "bzOO8UauTDuJGLp86VIk77sxsdPfPH",
+     "core": "bzOO8UauTDuJGLp86VIk77sxsdPfPH",
+     "box": [
+      290,
+      297,
+      761,
+      322
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/17_terminal_slack_stripe.png",
+   "description": "terminal: worker log leaking Slack bot token + Stripe key",
+   "width": 2400,
+   "height": 211,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "xoxb-748556349282-792170636820-xwPsm5Qp1CpcPnJX1QKxdKYZ",
+     "core": "xwPsm5Qp1CpcPnJX1QKxdKYZ",
+     "box": [
+      540,
+      75,
+      1402,
+      100
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "rk_test_VvRqeR2konH845lmOMpfKquE",
+     "core": "VvRqeR2konH845lmOMpfKquE",
+     "box": [
+      556,
+      112,
+      1058,
+      138
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/18_dark_dashboard_hosts.png",
+   "description": "dark Grafana-style dashboard with hosts, IPs, on-call email",
+   "width": 2400,
+   "height": 1000,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "internal_host",
+     "text": "10.0.1.10",
+     "core": "10.0.1.10",
+     "box": [
+      70,
+      195,
+      184,
+      213
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "auth.svc.internal",
+     "core": "auth.svc.internal",
+     "box": [
+      1250,
+      195,
+      1452,
+      213
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "192.168.40.2:5672",
+     "core": "192.168.40.2:5672",
+     "box": [
+      70,
+      575,
+      299,
+      593
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "redis-0.cache.local",
+     "core": "redis-0.cache.local",
+     "box": [
+      1250,
+      575,
+      1475,
+      593
+     ]
+    },
+    {
+     "category": "email",
+     "text": "sre-oncall@acme-corp.io",
+     "core": "sre-oncall@acme-corp.io",
+     "box": [
+      139,
+      905,
+      438,
+      928
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+1 646 555 0175",
+     "core": "+1 646 555 0175",
+     "box": [
+      543,
+      905,
+      755,
+      923
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/19_terminal_json_tokens.png",
+   "description": "terminal: JSON OAuth response (access/refresh tokens, email)",
+   "width": 2880,
+   "height": 372,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5MzU2OTIxIiwibmFtZSI6IlRlc3QgVXNlciIsImlhdCI6MTc4MzEyNTY0M30.Y-H4LfPyrZXzG-v21RqQP9_AMI9HjRIxggf60KIhOr_",
+     "core": "eyJzdWIiOiI5MzU2OTIxIiwibmFtZSI6IlRlc3QgVXNlciIsImlhdCI6MTc4MzEyNTY0M30.Y-H4LfPyrZXzG-v21RqQP9_AMI9HjRIxggf60KIhOr_",
+     "box": [
+      298,
+      143,
+      2496,
+      167
+     ]
+    },
+    {
+     "category": "high_entropy",
+     "text": "5SrgUGY-0TV3HCyOjc4Ru1344WLUELOfVBHV7Sx3",
+     "core": "5SrgUGY-0TV3HCyOjc4Ru1344WLUELOfVBHV7Sx3",
+     "box": [
+      313,
+      177,
+      892,
+      200
+     ]
+    },
+    {
+     "category": "email",
+     "text": "maria.garcia@example.org",
+     "core": "maria.garcia@example.org",
+     "box": [
+      197,
+      245,
+      545,
+      268
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/20_clean_code.png",
+   "description": "CLEAN: editor with ordinary code and comments",
+   "width": 1900,
+   "height": 470,
+   "expect_clean": true,
+   "secrets": []
+  },
+  {
+   "file": "images/21_clean_test_run.png",
+   "description": "CLEAN: terminal with a passing test run",
+   "width": 1800,
+   "height": 396,
+   "expect_clean": true,
+   "secrets": []
+  },
+  {
+   "file": "images/22_terminal_1x_small_font.png",
+   "description": "1x (non-retina) terminal, 13px font, key + email",
+   "width": 900,
+   "height": 124,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "sk-9AiXUyPMwqMj526wQeMXOy7w5grDiHSTJAo4mQwd",
+     "core": "9AiXUyPMwqMj526wQeMXOy7w5grDiHSTJAo4mQwd",
+     "box": [
+      352,
+      42,
+      690,
+      56
+     ]
+    },
+    {
+     "category": "email",
+     "text": "dev.ops@acme-corp.io",
+     "core": "dev.ops@acme-corp.io",
+     "box": [
+      196,
+      60,
+      354,
+      74
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "10.0.0.5",
+     "core": "10.0.0.5",
+     "box": [
+      110,
+      80,
+      174,
+      89
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/23_fullscreen_terminal.png",
+   "description": "FULL SCREEN 2880x1800 retina terminal (build + deploy log)",
+   "width": 2880,
+   "height": 1800,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "internal_host",
+     "text": "registry.internal:5000",
+     "core": "registry.internal:5000",
+     "box": [
+      298,
+      619,
+      617,
+      642
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "sk-ant-api03-hxnn6StcNwbDyeqEfba1xKz9KPLQqZ6yJcryOAqWKqBSkfB6",
+     "core": "hxnn6StcNwbDyeqEfba1xKz9KPLQqZ6yJcryOAqWKqBSkfB6",
+     "box": [
+      486,
+      653,
+      1369,
+      676
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "ghp_IfjsXyatCkhfySiZbz2ASJe5KazV0ZtE7cMH",
+     "core": "IfjsXyatCkhfySiZbz2ASJe5KazV0ZtE7cMH",
+     "box": [
+      327,
+      687,
+      906,
+      711
+     ]
+    },
+    {
+     "category": "email",
+     "text": "release-bot@acme-corp.io",
+     "core": "release-bot@acme-corp.io",
+     "box": [
+      284,
+      721,
+      632,
+      744
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/24_fullscreen_dashboard.png",
+   "description": "FULL SCREEN 2880x1800 retina admin dashboard",
+   "width": 2880,
+   "height": 1800,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "api_key",
+     "text": "sk-mt5tWgWY2prSWOZMTrO5tFnrjpcrlESjXbcP6tyj",
+     "core": "mt5tWgWY2prSWOZMTrO5tFnrjpcrlESjXbcP6tyj",
+     "box": [
+      900,
+      294,
+      1470,
+      316
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "sk-sGRwFzC8UAAF6irvjs0qxYmlztvcKxdj8tzLbo0A",
+     "core": "sGRwFzC8UAAF6irvjs0qxYmlztvcKxdj8tzLbo0A",
+     "box": [
+      900,
+      374,
+      1470,
+      396
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "sk-cPFozUQBMm9ydYtGKbeuPgXhFLPE6PMoXB8Ndn1B",
+     "core": "cPFozUQBMm9ydYtGKbeuPgXhFLPE6PMoXB8Ndn1B",
+     "box": [
+      900,
+      454,
+      1470,
+      476
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "AKIAZGZBBRACTCFIIJLC",
+     "core": "ZGZBBRACTCFIIJLC",
+     "box": [
+      900,
+      535,
+      1165,
+      551
+     ]
+    },
+    {
+     "category": "api_key",
+     "text": "AIza0i4dVGScD-lSHh9zznXTeAFT-cBA5xwjBiF",
+     "core": "0i4dVGScD-lSHh9zznXTeAFT-cBA5xwjBiF",
+     "box": [
+      900,
+      614,
+      1417,
+      636
+     ]
+    },
+    {
+     "category": "email",
+     "text": "olivia.brown@example.com",
+     "core": "olivia.brown@example.com",
+     "box": [
+      760,
+      865,
+      1092,
+      888
+     ]
+    },
+    {
+     "category": "email",
+     "text": "noah.wilson@example.com",
+     "core": "noah.wilson@example.com",
+     "box": [
+      760,
+      935,
+      1089,
+      958
+     ]
+    },
+    {
+     "category": "email",
+     "text": "emma.davis@example.com",
+     "core": "emma.davis@example.com",
+     "box": [
+      760,
+      1005,
+      1093,
+      1028
+     ]
+    },
+    {
+     "category": "email",
+     "text": "ap@acme-corp.io",
+     "core": "ap@acme-corp.io",
+     "box": [
+      760,
+      1075,
+      971,
+      1098
+     ]
+    },
+    {
+     "category": "phone",
+     "text": "+1 (650) 555-0123",
+     "core": "+1 (650) 555-0123",
+     "box": [
+      601,
+      1165,
+      833,
+      1186
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "db-primary.internal:5432",
+     "core": "db-primary.internal:5432",
+     "box": [
+      1720,
+      865,
+      2019,
+      888
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "db-replica.internal:5432",
+     "core": "db-replica.internal:5432",
+     "box": [
+      1720,
+      935,
+      2009,
+      958
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "10.8.0.21:6379",
+     "core": "10.8.0.21:6379",
+     "box": [
+      1720,
+      1005,
+      1904,
+      1023
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/25_terminal_k8s_secret.png",
+   "description": "terminal: kubectl get secret -o yaml (base64 data)",
+   "width": 2000,
+   "height": 470,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "assignment",
+     "text": "cEBacDBNeDBiWTBpbWdMcQ==",
+     "core": "cEBacDBNeDBiWTBpbWdMcQ==",
+     "box": [
+      211,
+      186,
+      588,
+      211
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "cHo3eUtrdUVpcnRHUEVRUDhRcldwd0Va",
+     "core": "cHo3eUtrdUVpcnRHUEVRUDhRcldwd0Va",
+     "box": [
+      227,
+      223,
+      729,
+      248
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "c3ZjLWJpbGxpbmc=",
+     "core": "c3ZjLWJpbGxpbmc=",
+     "box": [
+      211,
+      260,
+      463,
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "file": "images/26_editor_python_secrets.png",
+   "description": "light editor: python settings with secret assignments",
+   "width": 1700,
+   "height": 285,
+   "expect_clean": false,
+   "secrets": [
+    {
+     "category": "assignment",
+     "text": "RmrkNaOynzzl6wMZGpoXxPb69rk8q1Bn",
+     "core": "RmrkNaOynzzl6wMZGpoXxPb69rk8q1Bn",
+     "box": [
+      243,
+      112,
+      745,
+      137
+     ]
+    },
+    {
+     "category": "assignment",
+     "text": "s3cr3t!Passw0rd",
+     "core": "s3cr3t!Passw0rd",
+     "box": [
+      258,
+      149,
+      494,
+      169
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "app.internal",
+     "core": "app.internal",
+     "box": [
+      305,
+      186,
+      494,
+      211
+     ]
+    },
+    {
+     "category": "internal_host",
+     "text": "localhost",
+     "core": "localhost",
+     "box": [
+      556,
+      186,
+      698,
+      206
+     ]
+    }
+   ]
+  }
+ ]
+}
