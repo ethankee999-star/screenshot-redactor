@@ -61,10 +61,16 @@ After the script finishes, you still need to:
 1. Start Hammerspoon and click its menu-bar icon → **Reload Config**.
 2. Allow Hammerspoon notifications (System Settings → Notifications →
    Hammerspoon). Every press reports what it did as a notification.
-3. Use it: ⌃⇧⌘4 → **⌃⌥⌘V** → ⌘V.
+3. Use it: ⌃⇧⌘4 → **⌃⌥⌘V** → ⌘V. **⌃⌘V** does the same thing (a
+   second, simpler binding that is also registered by default).
 
 To change the hotkey, edit `M.hotkey` in
-`~/.hammerspoon/screenshot_redactor.lua` and reload the config.
+`~/.hammerspoon/screenshot_redactor.lua` and reload the config. The extra
+⌃⌘V binding is `M.bindingAlt` in the same file.
+
+Hammerspoon has to be running for the shortcut to work — tick **Launch
+Hammerspoon at login** in its Preferences (or add it under System Settings →
+General → Login Items).
 
 ### Linux / development (tesseract backend)
 

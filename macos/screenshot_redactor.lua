@@ -78,4 +78,6 @@ function M.pasteSafe()
 end
 
 M.binding = hs.hotkey.bind(M.hotkey[1], M.hotkey[2], M.pasteSafe)
+-- Second, simpler binding: Ctrl+Cmd+V.
+M.bindingAlt = hs.hotkey.bind({ "ctrl", "cmd" }, "v", M.pasteSafe)
 return M
